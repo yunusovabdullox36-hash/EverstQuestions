@@ -8,8 +8,10 @@ const WelcomePage = ({ onStart }) => {
 
       </div>
 
-      <p className="text-white/50 text-sm tracking-widest font-syne">
-        Welcome the best tests
+      <p className="text-white/50 text-sm tracking-widest font-syne text-center">
+        Study In Monster Mode. <br />
+        Achieve Monster Results!
+
       </p>
 
       <button
